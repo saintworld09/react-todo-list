@@ -1,0 +1,159 @@
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --success: #22c55e;
+  --danger: #ef4444;
+  --danger-dark: #dc2626;
+
+  --bg: #eef3fb;
+  --card: #ffffff;
+  --text: #1e293b;
+  --border: #dbe3ef;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #dbeafe, #f8fafc);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 50px 20px;
+}
+
+#root {
+  width: 100%;
+  max-width: 700px;
+}
+
+.new-item-form {
+  background: var(--card);
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0,0,0,.08);
+  margin-bottom: 30px;
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.form-row label {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.new-item-form input {
+  width: 100%;
+  padding: 15px;
+  font-size: 1rem;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  outline: none;
+  transition: .3s;
+}
+
+.new-item-form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 5px rgba(37,99,235,.15);
+}
+
+.btn {
+  margin-top: 18px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  padding: 15px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: var(--primary);
+  color: white;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.header {
+  text-align: center;
+  font-size: 2.3rem;
+  color: var(--text);
+  margin-bottom: 25px;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.list li {
+  background: var(--card);
+  border-radius: 15px;
+  padding: 18px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,.05);
+  transition: .25s;
+}
+
+.list li:hover {
+  transform: translateY(-3px);
+}
+
+.list li label {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text);
+  flex: 1;
+}
+
+.list li input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  accent-color: var(--success);
+  cursor: pointer;
+}
+
+.list li:has(input:checked) label {
+  text-decoration: line-through;
+  color: #94a3b8;
+}
+
+.btn-danger {
+  background: var(--danger);
+  width: auto;
+  padding: 10px 18px;
+  margin: 0;
+}
+
+.btn-danger:hover {
+  background: var(--danger-dark);
+}
+
+.empty-message {
+  text-align: center;
+  padding: 40px;
+  font-size: 1.2rem;
+  color: #64748b;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.05);
+}
